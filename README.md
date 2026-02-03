@@ -1,87 +1,53 @@
-# Portfolio
-Portfolio as a QA Engineer/Tester
+# QA Tester Portfolio
 
-About me 👋
+## About
+Detail-oriented QA tester with experience validating SaaS web applications, executing smoke/UAT cycles, and collaborating in Agile teams. I focus on creating clear test documentation, reproducing defects quickly, and partnering with developers to ship reliable releases.
 
-www.linkedin.com/in/dennis-jr-salazar
+**Location:** Open to remote
+**Contact:** [LinkedIn](https://www.linkedin.com/in/dennis-jr-salazar) · email@example.com
 
-My experience 🏢
-Being a junior software tester at Perfect Gym is my first professional position strictly in QA area. I have made a significant growth both in my tech and soft skills, such as strong analytical thinking and developped some know-how in test automation. In addition, in my previous job, one of my responsibilities was to oversee the correct operation of the internal system and report any bugs or defects to the administrators. I have grown very fond of this role, which has also made me interested in the QA path. My previous experience, although unrelated to the IT world, has allowed me to develop valuable soft skills in particular.
+## Core Skills
+- Test planning, test case design, and execution
+- Bug reporting and triage with clear reproduction steps
+- API testing (Postman) and exploratory testing
+- SQL for data validation and troubleshooting
+- Basic test automation with Python/Selenium
+- Agile/Scrum collaboration and UAT support
 
-Tools 🔧
-Jira - project management
-Confluence - storing informations and documents about project
-qTest - bug tracking
-Slack - communication within the team
-Chrome Devtools - for better testing and improving bug reports
-Google Drive - storing data
-Git - for better work in development team and controlling software versions
-GitHub - supporting Git and preparing my repositories
-Markdown - for better and easy formatting GitHub
-Xampp - practicing SQL
-Postman - API testing
-Selenium
-Visual Studio Code - practicing HTML and CSS
-Zephyr
+## Tools
+- Jira, Confluence, qTest, Zephyr
+- Postman, Chrome DevTools
+- Git/GitHub, Markdown
+- XAMPP (SQL practice)
+- VS Code
 
-Tech skills 💻
-SQL
-syntax and order of execution	comparison operators	logical operators	scalar functions	aggregation functions	others
-SELECT (*, LIKE, TOP)	=	AND	GETDATE	COUNT ()	JOIN
-FROM	!=	BETWEEN	UPPER	SUM ()	AS
-WHERE	<>	IN	LOWER	MIN ()	UNION
-GROUP BY	>	LIKE	DATEDIFF (HOUR, MONTH, YEAR etc.)		
-ORDER BY (ASC, DESC)	<	NOT			
-UPDATE (SET)	>=	OR			
-ALTER TABLE (ADD)	<=	IS NULL			
-INSERT INTO	!<	IS NOT NULL			
-!>				
-Rest API testing
-ISTQB Foundation Level knowledge
-Basic knowledge about software development models (waterfall, v model, iterative and incremental model, agile)
-Software testing
-Creating test cases
-Reporting bugs
-Creating bug reports
-Basic Python - for test automation
-Basic HTML and CSS
-Creating documentation
-experience with testing SaaS web applications
-performing smoke tests
-testing UAT
-scrum workflow
-Soft skills 📁
-precision
-communication
-assertiveness
-patience
-empathy
-Courses 📓
-QA Training + PORTFOLIO
-DareIT Challenge - automated tests + Python PORTFOLIO
-DareIT Challenge - become a manual tester PORTFOLIO
-Operating DevTools
-CherryIT COLT 1/2023 - Postman & Rest API - PORTFOLIO
-CherryIT COLT 2/2023 - Git - PORTFOLIO
-Fundamentals of manual software testing
-SQL training in 120 minutes
-Postman - REST API testing
-Certificates 🏆
-DareIT Challenge - become a manual tester
-Operating DevTools
-Fundamentals of manual software testing
-Postman - REST API testing
-INCO Green Digital Skills
-Samples 🔬
-1. Allegro Sandbox
+## Experience
+**Junior Software Tester — Perfect Gym**
+- Executed manual regression, smoke, and UAT suites for a SaaS platform.
+- Wrote test cases, test plans, and defect reports with clear steps and evidence.
+- Collaborated with developers and product owners to clarify requirements and scope.
 
-Test plan
-Test cases
-Bug report
-Test report
-2. Generic Shop by TestArmy
+**Operations Support (QA responsibilities)**
+- Monitored internal systems and reported defects to administrators.
+- Documented recurring issues and suggested process improvements.
 
-Test plan
-Scenario and test cases
-Bug report
-Test report
+## Selected Projects
+**Allegro Sandbox**
+- Deliverables: test plan, test cases, bug report, test report.
+
+**Generic Shop (TestArmy)**
+- Deliverables: test plan, scenarios, test cases, bug report, test report.
+
+## Certifications & Courses
+- ISTQB Foundation Level (knowledge)
+- DareIT Challenge — Manual Tester Portfolio
+- DareIT Challenge — Automated Tests + Python Portfolio
+- CherryIT COLT — Postman & REST API
+- CherryIT COLT — Git
+- Fundamentals of Manual Software Testing
+- Operating DevTools
+- INCO Green Digital Skills
+
+## Soft Skills
+- Precision, communication, assertiveness
+- Patience, empathy, strong analytical thinking
